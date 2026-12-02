@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parqueadero IUSH | Pagos y Recargas</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Barra superior -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+        <div class="container-fluid px-lg-4">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <img src="img/Logo_IUSH.jpg" alt="Logo IUSH" class="logo-iush">
+                <span>
+                    <strong class="d-block">Parqueadero IUSH</strong>
+                    <small class="text-secondary">Portal Universitario</small>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav mx-auto menu-principal">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#recargas">Pagos y Recargas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historial">Historial</a></li>
+                </ul>
+
+                <div class="usuario d-flex align-items-center gap-3">
+                    <div class="text-end">
+                        <span class="badge text-bg-primary">ESTUDIANTE</span>
+                        <div class="small text-secondary mt-1">● Vehículo: Moto (KLY-42F)</div>
+                    </div>
+                    <div class="text-end d-none d-md-block">
+                        <strong>Carlos Mario Vélez</strong>
+                        <small class="d-block text-secondary">carlos.velez@iush.edu.co</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container-fluid px-3 px-lg-4 py-4" id="inicio">
+
+        <!-- Aviso de saldo bajo -->
+        <div class="alert alert-warning aviso-saldo d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+            <div>
+                <strong><i class="bi bi-exclamation-triangle-fill me-2"></i>Saldo disponible bajo</strong>
+                <p class="mb-0">Tu saldo es de solo $3.500 COP. Te sugerimos recargar con anticipación para evitar filas al salir del campus.</p>
+            </div>
+            <a href="#recargas" class="btn btn-warning btn-oscuro">Recargar ahora</a>
+        </div>
+
+        <div class="row g-4">
+            <!-- Columna izquierda -->
+            <div class="col-12 col-xl-5">
+
+                <!-- Monedero -->
+                <section class="card panel-card mb-4">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
+                            <span class="etiqueta"><i class="bi bi-wifi me-1"></i> MONEDERO DIGITAL NFC</span>
+                            <span class="badge-vinculado">● Vinculado: Carnet #8492</span>
+                        </div>
+
+                        <p class="texto-label mb-1">SALDO DISPONIBLE</p>
+                        <h1 class="saldo-principal mb-0" id="saldoDisponible">$3.500 <small>COP</small></h1>
+                        <p class="text-secondary small">Alcanza para 1 salida de tu vehículo registrado.</p>
+
+                        <div class="saldo-pendiente mt-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong class="texto-label">SALDO PENDIENTE POR ACTIVAR</strong>
+                                <i class="bi bi-cash-coin fs-4"></i>
+                            </div>
+                            <h2 class="fw-bold mb-2" id="saldoPendiente">$10.000 <small>COP</small></h2>
+                            <p class="small text-secondary">Sincroniza los fondos al instante con tu carnet institucional o llavero NFC al pulsar aquí o acercarlo al punto de validación en torniquetes.</p>
+                            <button class="btn btn-primary w-100" id="btnActivar">
+                                <i class="bi bi-arrow-repeat me-2"></i>Activar saldo ahora
+                            </button>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mt-3 small text-secondary">
+                            <span><i class="bi bi-check-circle me-1"></i>Acceso automático sin tiquete</span>
+                            <strong>Rev. 08:30 AM</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tarifas -->
+                <section class="card tarifa-card">
+                    <div class="card-body p-4">
+                        <h3 class="h5 fw-bold"><i class="bi bi-p-square-fill me-2"></i>Tarifas Vigentes</h3>
+                        <p class="small text-secondary">Cobro por jornada / evento institucional</p>
+
+                        <div class="tarifa-item">
+                            <div>
+                                <strong><i class="bi bi-bicycle me-2"></i>Moto</strong>
+                                <small class="d-block text-secondary">Tu vehículo registrado (KLY-42F)</small>
+                            </div>
+                            <strong>$3.300 <small>COP</small></strong>
+                        </div>
+
+                        <div class="tarifa-item">
+                            <div>
+                                <strong><i class="bi bi-car-front me-2"></i>Carro</strong>
+                                <small class="d-block text-secondary">Automóviles o camperos</small>
+                            </div>
+                            <strong>$3.800 <small>COP</small></strong>
+                        </div>
+
+                        <p class="small text-secondary fst-italic mb-0 mt-3">
+                            <i class="bi bi-shield-check me-1"></i>Tarifa subsidiada para la comunidad IUSH.
+                        </p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Columna derecha: recarga -->
+            <div class="col-12 col-xl-7" id="recargas">
+                <section class="card panel-card h-100">
+                    <div class="card-body p-4 p-lg-4">
+                        <div class="d-flex justify-content-between align-items-start gap-2">
+                            <div>
+                                <h2 class="h3 fw-bold mb-1">Recargar Saldo</h2>
+                                <p class="text-secondary">Selecciona el monto deseado y tu medio de pago institucional de preferencia.</p>
+                            </div>
+                            <span class="badge text-bg-success">Inmediato</span>
+                        </div>
+
+                        <label class="form-label texto-label mt-3">SELECCIONAR MONTO SUGERIDO</label>
+                        <div class="row g-2 mb-4">
+                            <div class="col-6 col-md-3"><button class="btn btn-monto w-100" data-monto="5000">$5.000</button></div>
+                            <div class="col-6 col-md-3"><button class="btn btn-monto w-100 active" data-monto="10000">$10.000</button></div>
+                            <div class="col-6 col-md-3"><button class="btn btn-monto w-100" data-monto="20000">$20.000</button></div>
+                            <div class="col-6 col-md-3"><button class="btn btn-monto w-100" data-monto="50000">$50.000</button></div>
+                        </div>
+
+                        <label for="montoPersonalizado" class="form-label texto-label">O ESCRIBE UN VALOR PERSONALIZADO</label>
+                        <div class="input-group input-group-lg mb-1">
+                            <span class="input-group-text">$</span>
+                            <input type="number" class="form-control" id="montoPersonalizado" value="10000" min="2000" max="200000">
+                            <span class="input-group-text">COP</span>
+                        </div>
+                        <p class="small text-secondary">Mínimo $2.000 - Máximo $200.000 COP</p>
+
+                        <label class="form-label texto-label mt-3">MEDIO DE PAGO</label>
+                        <div class="row g-2">
+                            <div class="col-12 col-md-4">
+                                <label class="medio-pago w-100">
+                                    <input type="radio" name="pago" value="PSE / Nequi" checked>
+                                    <i class="bi bi-bank fs-4"></i>
+                                    <strong>PSE / Nequi</strong>
+                                    <small>Banca digital y cuentas corrientes / ahorros</small>
+                                </label>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label class="medio-pago w-100">
+                                    <input type="radio" name="pago" value="Crédito / Débito">
+                                    <i class="bi bi-credit-card fs-4"></i>
+                                    <strong>Crédito / Débito</strong>
+                                    <small>Visa, Mastercard, American Express</small>
+                                </label>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label class="medio-pago w-100">
+                                    <input type="radio" name="pago" value="Transferencia QR">
+                                    <i class="bi bi-qr-code fs-4"></i>
+                                    <strong>Transferencia QR</strong>
+                                    <small>Bancolombia, dale!, Daviplata</small>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="resumen-pago mt-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Subtotal recarga:</span><strong id="subtotal">$10.000 COP</strong>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Comisión del portal IUSH:</span><strong class="text-success">$0 COP (Gratis)</strong>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center total-pago">
+                                <strong>Total a pagar:</strong><strong class="precio-total" id="total">$10.000 COP</strong>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-lg w-100 mt-4" id="btnRecargar">
+                            <i class="bi bi-lock-fill me-2"></i>Recargar ahora
+                        </button>
+                        <p class="small text-secondary text-center mt-3 mb-0">
+                            <i class="bi bi-shield-lock me-1"></i>Transacción de demostración. No se realiza ningún cobro real.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Historial -->
+        <section class="card panel-card mt-4" id="historial">
+            <div class="card-body p-4">
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                    <h2 class="h4 fw-bold mb-0"><i class="bi bi-receipt me-2"></i>Últimos movimientos</h2>
+                    <a href="#historial" class="text-decoration-none fw-semibold">Ver historial completo <i class="bi bi-arrow-right"></i></a>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table align-middle tabla-movimientos mb-0">
+                        <thead>
+                            <tr>
+                                <th>FECHA Y HORA</th>
+                                <th>CONCEPTO / MOVIMIENTO</th>
+                                <th>MONTO</th>
+                                <th>REFERENCIA / DISPOSITIVO</th>
+                                <th>ESTADO</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tablaMovimientos">
+                            <tr>
+                                <td>Hoy, 08:15 AM</td>
+                                <td><i class="bi bi-arrow-up-circle-fill text-danger me-1"></i>Cobro salida - Moto</td>
+                                <td class="fw-semibold">-$3.300 COP</td>
+                                <td>Carnet NFC #8492</td>
+                                <td><span class="estado estado-ok">● Sincronizado</span></td>
+                            </tr>
+                            <tr>
+                                <td>Ayer, 05:40 PM</td>
+                                <td><i class="bi bi-arrow-down-circle-fill text-success me-1"></i>Recarga web - PSE</td>
+                                <td class="fw-semibold text-success">+$10.000 COP</td>
+                                <td>Ref #REC-98214</td>
+                                <td><span class="estado estado-pendiente">● Pendiente por activar</span></td>
+                            </tr>
+                            <tr>
+                                <td>24 Oct, 01:20 PM</td>
+                                <td><i class="bi bi-arrow-up-circle-fill text-danger me-1"></i>Cobro salida - Moto</td>
+                                <td class="fw-semibold">-$3.300 COP</td>
+                                <td>Carnet NFC #8492</td>
+                                <td><span class="estado estado-ok">● Sincronizado</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center text-secondary small py-4">
+            Parqueadero IUSH · Portal Universitario
+        </footer>
+    </main>
+
+    <!-- Bootstrap y JavaScript propio -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
